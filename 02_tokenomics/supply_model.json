@@ -1,0 +1,9 @@
+{
+  "token_symbol": "RCY",
+  "proposed_max_supply": "1000000000",
+  "decimals": 18,
+  "status": "PROPOSAL_ONLY_NOT_APPROVED",
+  "minting_after_deployment": false,
+  "network": "UNDECIDED",
+  "notes": "Design hypothesis only. No token has been deployed or issued. Requires legal, economic and technical approval."
+}
