@@ -1,0 +1,12 @@
+{
+  "status": "ILLUSTRATIVE_NOT_APPROVED",
+  "proposed_allocation": [
+    {"category":"ecological_rewards","share_percent":40,"amount_rcy":"400000000"},
+    {"category":"infrastructure_development","share_percent":20,"amount_rcy":"200000000"},
+    {"category":"reserve","share_percent":15,"amount_rcy":"150000000"},
+    {"category":"team_and_development","share_percent":10,"amount_rcy":"100000000"},
+    {"category":"liquidity","share_percent":10,"amount_rcy":"100000000"},
+    {"category":"audit_and_partnerships","share_percent":5,"amount_rcy":"50000000"}
+  ],
+  "warning": "Illustrative allocation only; vesting, custody, governance and legal treatment remain undefined."
+}
