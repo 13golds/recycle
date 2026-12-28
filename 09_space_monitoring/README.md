@@ -69,3 +69,33 @@ The Agent 01 RECYCLE bridge is a future interface concept only.
 Stage 9A architecture and data contract are recorded as accepted by Coordinator №13. This does not accept the pilot, deploy infrastructure, authorize mass requests, or establish environmental findings.
 
 Stage 9B work remains unstarted pending a reconciled plan and a separate execution decision.
+
+
+## 8. Coordinator decision log — 2026-12-28
+
+**Decision authority:** Coordinator №13  
+**Decision:** STAGE_9A = ACCEPTED  
+**Archive:** `AGENT_01_MISSION_SPEC_v2.1.1.zip`  
+**Archive size:** 24,156 bytes  
+**Archive SHA-256:** `24b58e3d28b6c968ee28ffa3f2f70037215b36d90f2ac7c5a95aaa3958a51544`  
+**Archive repository status:** ZIP is not stored in this repository; the source archive remains unchanged.
+
+The archive's internal `PACKAGE_STATUS.json` value `READY_FOR_COORDINATOR_REVIEW` is preserved as the original package state. Coordinator acceptance is recorded here as a separate governance event; no archive contents are rewritten.
+
+### Stage 9 sequence — confirmed
+
+- **Stage 9A:** mission architecture and data contract — ACCEPTED.
+- **Stage 9B:** acquire and independently verify original SATCAT and GP/OMM source data for pilot NORAD 81011 only.
+- **Stage 9C:** prototype immutable observation storage and compare sequential snapshots.
+
+The other 89 objects must not be subjected to mass validation during Stage 9B. If official source acquisition is technically blocked, record `BLOCKED` with evidence of the network/source failure. Do not substitute synthetic data for missing official source payloads.
+
+Stage 9B is defined but not started by this documentation change. No network acquisition was initiated.
+
+### Scope limits reaffirmed
+
+- Original 90-object CSV remains unchanged.
+- NORAD 81011 remains `PARTIAL_NOT_PASSED` until official source records are obtained and independently checked.
+- No permanent storage, scheduler or automatic monitoring is deployed.
+- No environmental observations or findings are claimed.
+- Stage 9C is not started.
