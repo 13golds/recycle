@@ -139,3 +139,15 @@ The embedded `PLAN/STAGE_9_PLAN.md` defines Stage 9B as the NORAD 81011 source-a
 ### Decision
 
 Keep this geospatial reservation non-operational and keep this pull request in Draft. Do not claim environmental observations, site detections or integration. A separate orbital-monitoring module may register the accepted Stage 9A architecture without merging this PR or changing its scope.
+
+
+## 12. Coordinator decision — Stage 9 sequence confirmed (2026-12-28)
+
+Coordinator №13 confirmed the original Stage 9 plan:
+- Stage 9A — mission architecture and data contract: ACCEPTED.
+- Stage 9B — acquire and independently verify original SATCAT and GP/OMM source data for pilot NORAD 81011 only.
+- Stage 9C — prototype immutable observation storage and compare sequential snapshots.
+
+The earlier numbering conflict is resolved. This geospatial reservation remains separate from the orbital-object registry and remains non-operational. No Earth-observation products or environmental findings are currently confirmed. The accepted Agent 01 archive is not stored in this repository; its filename, size (24,156 bytes), SHA-256 and verification record are documented in the separate `09_space_monitoring/DECISION_LOG.md` proposed by PR #3.
+
+PR #2 remains Draft pending review. No merge or deployment is authorized by this decision.
