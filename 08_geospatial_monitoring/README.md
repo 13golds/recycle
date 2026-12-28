@@ -106,3 +106,36 @@ The Agent 01 archive is not included in this change and must not be treated as a
 ## 10. Next step
 
 Await the updated Agent 01 mission specification, data schema and Stage 9 plan. Review them independently and, if accepted, prepare a separate integration proposal and implementation pull request.
+
+
+## 11. Technical alignment review — Agent 01 Mission Specification v2.1.1
+
+**Review status:** PARTIAL ALIGNMENT / COORDINATION REQUIRED  
+**Reviewed artifact:** `AGENT_01_MISSION_SPEC_v2.1.1.zip`  
+**Archive SHA-256:** `24b58e3d28b6c968ee28ffa3f2f70037215b36d90f2ac7c5a95aaa3958a51544`
+
+The v2.1.1 bridge document is conceptually compatible with this reserved module. It provides a more specific lineage chain:
+
+`SPACE_PLATFORM -> SENSOR -> ACQUISITION -> PRODUCT -> PROCESSING_LINEAGE -> EARTH_FEATURE`
+
+It also specifies metadata not yet represented as a formal schema in this reservation: verified platform/sensor identity, acquisition interval, product/granule identifiers, footprint and CRS, native spatial resolution, QA masks, calibration, uncertainty, ground validation, licensing and processing lineage.
+
+### Alignment findings
+
+- **Aligned:** orbital catalogue data and Earth-observation products are separate domains; NORAD identity alone does not establish a surface observation.
+- **Aligned:** environmental interpretation requires independent EO products, quality assessment, uncertainty and appropriate validation.
+- **Aligned:** provenance, immutable source references and versioned processing are required.
+- **Gap:** this reserved module's conceptual observation record is not yet mapped field-by-field to the Agent 01 bridge contract.
+- **Gap:** no production EO product schema, API, connector or validated environmental observation exists.
+
+### Stage 9A acceptance record
+
+The coordinator has reported `STAGE_9A = ACCEPTED`. The package's embedded `PACKAGE_STATUS.json` still says `READY_FOR_COORDINATOR_REVIEW`; this is retained as the package's original pre-acceptance state. The coordinator's acceptance is a separate governance event and does not alter the archive.
+
+### Stage numbering coordination issue
+
+The embedded `PLAN/STAGE_9_PLAN.md` defines Stage 9B as the NORAD 81011 source-acquisition pilot and Stage 9C as the immutable-store prototype. The subsequent coordinator instruction describes Stage 9B as the immutable-store prototype and sequential-snapshot comparison. These definitions are not silently reconciled here. The coordinator should issue a versioned Stage 9 plan or explicit stage-mapping decision before implementation.
+
+### Decision
+
+Keep this geospatial reservation non-operational and keep this pull request in Draft. Do not claim environmental observations, site detections or integration. A separate orbital-monitoring module may register the accepted Stage 9A architecture without merging this PR or changing its scope.
