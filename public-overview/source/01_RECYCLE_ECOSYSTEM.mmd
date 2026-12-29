@@ -1,0 +1,14 @@
+%% Public RECYCLE ecosystem overview
+flowchart LR
+  P[People] --> APP[RECYCLE mobile app]
+  APP --> MAP[Map of participating collection points]
+  MAP --> CP[Participating collection points]
+  CP --> LOG[Existing or partner logistics]
+  LOG --> PL[Recycling plants]
+  PL --> OUT[Recycled outputs]
+  OWN[Plant-owned collection points and routes] --> CP
+  CORE[RECYCLE coordination: partner connection and shared information]
+  APP --- CORE
+  CP --- CORE
+  LOG --- CORE
+  PL --- CORE
