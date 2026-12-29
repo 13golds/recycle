@@ -1,44 +1,56 @@
-# RECYCLE
+# RECYCLE — Global Circular Economy Network
 
-**Global Circular Economy Network**
+**Connecting people, collection points, companies, logistics and recycling plants.**
 
-> From Waste to Value. From Data to Trust.
+RECYCLE is a proposed partner network for the circular economy. It is designed to make existing recycling infrastructure easier to discover, connect and coordinate through a shared digital layer.
 
-RECYCLE is a proposed international digital infrastructure for traceable collection, sorting, transport and recycling of secondary materials. The project aims to connect physical recycling operations with verifiable digital records and, only after operational validation, an ecosystem token.
+![RECYCLE partner ecosystem](assets/recycle-ecosystem.svg)
 
-## Project status
+## What RECYCLE aims to solve
 
-**Stage:** architecture and feasibility design  
-**Version:** 0.1 scaffold  
-**Status:** draft — not a live recycling registry, token issuance, certification or investment offer.
+Recyclable materials, collection sites, transport operators and recycling plants often work through separate systems. RECYCLE aims to connect these participants without replacing infrastructure that already works.
 
-## Core principles
+## How it works
 
-1. Physical recycling must be evidenced outside the blockchain.
-2. A collected, sorted and recycled quantity are distinct states.
-3. Each material batch must have a unique identifier and an auditable evidence trail.
-4. Personal data and confidential commercial documents stay off-chain; only suitable references and cryptographic hashes may be anchored.
-5. Rewards are issued only under a published, tested and funded methodology.
-6. Token issuance and public trading remain gated by technical, operational and jurisdiction-specific legal review.
+1. A person uses the proposed RECYCLE mobile app to find participating collection points on a map.
+2. The person checks which material categories a location accepts and brings suitable material there.
+3. The collection point checks and records the handover; the person can receive a confirmation in the app.
+4. Participating companies and plants can connect suitable existing collection sites, suppliers and logistics arrangements by agreement.
+5. RECYCLE provides a shared coordination and information layer for participating partners.
 
-## Repository map
+## The person's journey
 
-- `01_white_paper/` — Russian and English White Paper drafts.
-- `02_tokenomics/` — supply, allocation and vesting models.
-- `03_blockchain/` — token and smart-contract requirements.
-- `04_recycling/` — material registry, verification and anti-fraud protocol.
-- `05_economy/` — reward formula and business model.
-- `06_legal/` — jurisdiction matrix and regulatory checklist.
-- `07_coordination/` — agent assignments and acceptance criteria.
+![RECYCLE person journey](assets/person-journey.svg)
 
-## Important status of proposed parameters
+The app and map are proposed project components; they are not represented as currently deployed services. A handover confirmation records the event and does not guarantee a reward.
 
-The proposed maximum supply of **1,000,000,000 RCY** is a design hypothesis only. No token contract, token issuance, exchange listing, guaranteed value or investor rights are established by this repository at this stage.
+## Working with existing infrastructure
 
-## First milestone
+![RECYCLE partner data flow](assets/partner-data-flow.svg)
 
-Demonstrate one real material batch from intake and weighing through processing, supported by primary documents and an independent verification process. Token rewards must remain disabled until the pilot methodology, controls and budget are approved.
+RECYCLE is not intended to replace plant-owned collection points, company operations, carriers or established routes. Partners retain ownership, operational control and responsibility for their infrastructure. Any connection is subject to agreement.
 
-## Working method
+## RCY — conceptual role
 
-Changes should be made in short-lived branches and reviewed through pull requests. Do not commit secrets, personal data, private partner documents, or unredacted commercial records.
+RCY is a proposed ecosystem token concept that may support environmental participation incentives in a future approved model. Its rules, amounts, issuance and distribution have not been approved. No token issuance or distribution is currently claimed.
+
+## Project stage
+
+**Current stage: concept and architecture design.** RECYCLE does not claim a live international partner network, a deployed mobile application, an operating collection-point map, connected recycling plants or verified environmental outcomes.
+
+## Principles
+
+- Connect and improve existing infrastructure rather than duplicate it.
+- Keep physical collection and recycling operations at the centre.
+- Make partner participation and material handovers more transparent.
+- Distinguish recorded handover from actual downstream recycling.
+- Introduce incentives only after operational, economic, environmental and legal review.
+
+## Public materials
+
+- [Public overview and diagrams](public-overview/README.md)
+- [RECYCLE ecosystem diagram](public-overview/diagrams/01_RECYCLE_ECOSYSTEM.svg)
+- [Person journey](public-overview/diagrams/02_PERSON_JOURNEY.svg)
+- [Partner data flow](public-overview/diagrams/03_PARTNER_DATA_FLOW.svg)
+
+This repository page is a public project introduction, not an offer to invest, a token-sale announcement, or a claim of operational deployment.
